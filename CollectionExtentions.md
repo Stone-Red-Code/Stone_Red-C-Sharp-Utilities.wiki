@@ -1,6 +1,6 @@
-# Stone_Red_Utilities.CollectionExtentions
+## Stone_Red_Utilities.CollectionExtentions
 
-## Methods
+### Methods
 
 * Print\<T>
   * Description: Prints items of an IEnumerable\<T>
