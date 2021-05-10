@@ -1,7 +1,6 @@
 # Welcome to the Stone_Red-C-Sharp-Utilities wiki!
 
 ## Table of contents
-* [Home](https://github.com/Stone-Red-Code/Stone_Red-C-Sharp-Utilities/wiki/Home)
 * [Install](https://github.com/Stone-Red-Code/Stone_Red-C-Sharp-Utilities/wiki/Install)
 * Features
   * [StringExtentions](https://github.com/Stone-Red-Code/Stone_Red-C-Sharp-Utilities/wiki/StringExtentions)
