@@ -1,6 +1,6 @@
-# Stone_Red_Utilities.ConsoleExtentions
+## Stone_Red_Utilities.ConsoleExtentions
 
-## Methods
+### Methods
 
 * Write
   * Description: Writes the text representation of the specified object to the standard output stream.
