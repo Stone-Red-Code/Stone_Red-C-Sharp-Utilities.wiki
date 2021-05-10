@@ -1,6 +1,6 @@
-# Stone_Red_Utilities.StringExtentions
+## Stone_Red_Utilities.StringExtentions
 
-## Methods
+### Methods
 
 * EqualsIgnoreCase
   * Description: Determines whether this instance and another specified string object have the same value regardless of upper and lower case.
