@@ -1,6 +1,6 @@
-### Stone_Red_Utilities.Logging
+# Stone_Red_Utilities.Logging
 
-#### Constructor
+## Constructor
 
 * Logger
   * Description: Initializes the logger with the default format and a file path.
