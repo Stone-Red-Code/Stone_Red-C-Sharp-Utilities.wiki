@@ -1,6 +1,6 @@
-### Stone_Red_Utilities.RandomExtentions
+# Stone_Red_Utilities.RandomExtentions
 
-#### Methods
+## Methods
 
 * NextItem
   * Description: Returns an random item from the specified collection using the Random class
