@@ -1,6 +1,6 @@
-# Stone_Red_Utilities.BoolExtentions
+## Stone_Red_Utilities.BoolExtentions
 
-## Methods
+### Methods
 
 * OneWayTrue
   * Description: Sets value to true if input is true. If input is false the value will not change.
