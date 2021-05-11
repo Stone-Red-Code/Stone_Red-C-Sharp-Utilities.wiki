@@ -11,7 +11,7 @@
     Logger logger = new Logger(LogTarget.ConsoleAndFile, "events.log", "{<dateTime>:HH:mm:ss} | {<level>,-7} | {<source>,-15} | {<message>}");
     ```
 
-#### Methods
+### Methods
 
 * Log
   * Description: Log the message to the specified output
