@@ -40,7 +40,7 @@
   * Output (Depends on the specified log format):
 
     ```text
-    :15:14 | Error   | Update manager  | something happend
+    12:15:14 | Error   | Update manager  | something happend
       ```
 
 * ClearLogFile
